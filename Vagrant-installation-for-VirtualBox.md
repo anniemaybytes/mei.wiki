@@ -3,7 +3,7 @@ Since we're using `debian/buster64` Vagrant Box that does not ship with VirtualB
 Get VirtualBox Guest Additions ISO for your VirtualBox release from: http://download.virtualbox.org/virtualbox
 
 Enter vagrant shell by typing `vagrant ssh` and issue following commands:
-```
+```sh
 sudo su
 wget [:vbox_iso_url]
 apt-get update
@@ -12,7 +12,7 @@ apt-get install build-essential module-assistant dkms
 reboot
 ```
 Wait for the machine to reboot manually and again type `vagrant ssh`. Continue with these commands:
-```
+```sh
 sudo su
 m-a prepare
 mount [:vbox_iso_filename] /media/cdrom
