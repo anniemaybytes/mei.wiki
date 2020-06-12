@@ -4,13 +4,11 @@
 - 8GB of RAM minimum
 - 20GB free disk space, ideally on SSD
 - Vagrant
-- Any hypervisor supported by Vagrant (VirtualBox is recommended and officially supported)
+- VirtualBox
 
 ### Getting started
 
 Bringing up development environment is very easy. Simply navigate to project root directory and type `vagrant up`.
-
-For VirtualBox, expect an error to show up about inability to mount `/code`. Follow instructions on [this page](Vagrant-installation-for-VirtualBox) and come back here once they're done.
 
 ### Post-installation
 
