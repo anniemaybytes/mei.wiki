@@ -1,7 +1,5 @@
 Our Vagrant configuration supports Xdebug connections for easier debugging.
 
---- IDE key for Xdebug is: **mei-image-server** ---
-
 Xdebug is configured in such a way that it is not enabled by default. If you want to use it, you need to enable it by sending special cookie request. It can be done manually, but there are numerous extensions to help you with it. Here are few:
 
 - [Chrome](https://chrome.google.com/extensions/detail/eadndfjplgieldjbigjakmdgkmoaaaoc)
