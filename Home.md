@@ -31,7 +31,7 @@ Vagrant exposes these ports on the `localhost` (`127.0.0.1`):
 
 In order to use the site, simply open your browser on `https://mei.animebytes.local:7443`.
 
-In order to access MariaDB instance, use username `mei` and password `mei`. Password for `root` account is `w3llkn0wn`.
+MariaDB instance is provisioned for access using either unix socket authentication or user `mei` with password `mei`.
 
 For configuring Xdebug with your IDE, see [this](Xdebug) wiki page.
 
