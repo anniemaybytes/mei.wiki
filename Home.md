@@ -4,7 +4,7 @@
 - 8GB of RAM minimum
 - 20GB free disk space, ideally on SSD
 - Vagrant
-- VirtualBox
+- VirtualBox or libvirt provider
 
 ### Getting started
 
