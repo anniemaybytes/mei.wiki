@@ -17,21 +17,22 @@ Once everything is ready, you should be dropped back to your shell's ready promp
 Navigate to your system's hosts file (`/etc/hosts` under *nix and `%systemroot%\system32\drivers\etc\hosts` under Windows) and add entries for:
 ```
 127.0.0.1 animebytes.local
+127.0.0.1 tracker.animebytes.local
 127.0.0.1 mei.animebytes.local
 127.0.0.1 status.animebytes.local
 ```
 
-Navigate to `vagrant/configs/etc/nginx` directory and import certificate named `mei.pem` in your system's local trust store. For Firefox, you may need to import it manually from Settings page. The self-signed certificate is valid only for domain `mei.animebytes.local`
+Navigate to `vagrant/configs/etc/nginx` directory and import certificate named `mei.local.pem` in your system's local trust store. For Firefox, you may need to import it manually from Settings page. The self-signed certificate is valid only for domain `mei.animebytes.local`
 
 ### Using environment
 
 Vagrant exposes these ports on the `localhost` (`127.0.0.1`):
 - `7443` for SSL
-- `7306` for MariaDB installation
+- `7306` for MariaDB
 
 In order to use the site, simply open your browser on `https://mei.animebytes.local:7443`.
 
-MariaDB instance is provisioned for access using either unix socket authentication or user `mei` with password `mei`.
+MariaDB instance is provisioned for access using either unix socket authentication (for root) or user `vagrant` with password `vagrant`.
 
 For configuring Xdebug with your IDE, see [this](Xdebug) wiki page.
 
